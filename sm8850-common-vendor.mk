@@ -12,6 +12,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/sm8850-common/proprietary/odm/etc/df_default.xml:$(TARGET_COPY_OUT_ODM)/etc/df_default.xml \
     vendor/xiaomi/sm8850-common/proprietary/odm/etc/init.panel_info.sh:$(TARGET_COPY_OUT_ODM)/etc/init.panel_info.sh \
     vendor/xiaomi/sm8850-common/proprietary/odm/etc/init/vendor.qti.camera.provider-service_64.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.qti.camera.provider-service_64.rc \
+    vendor/xiaomi/sm8850-common/proprietary/odm/etc/init/vendor.xiaomi.hardware.aidl.mtkeysoter-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hardware.aidl.mtkeysoter-service.rc \
     vendor/xiaomi/sm8850-common/proprietary/odm/etc/init/vendor.xiaomi.hardware.mlipay-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hardware.mlipay-service.rc \
     vendor/xiaomi/sm8850-common/proprietary/odm/etc/init/vendor.xiaomi.hw.touchfeature-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hw.touchfeature-service.rc \
     vendor/xiaomi/sm8850-common/proprietary/odm/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc \
@@ -1293,6 +1294,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.snapdragonServices.qape-V1-ndk \
     vendor.qti.syshealthmon-V1-ndk \
     vendor.xiaomi.hardware.aidl.mtdservice-V1-ndk \
+    vendor.xiaomi.hardware.aidl.mtkeysoter-V1-ndk \
     vendor.xiaomi.hardware.batteryantiaging-V1-ndk \
     vendor.xiaomi.hardware.blackbox-V1-ndk \
     vendor.xiaomi.hardware.display.mihwcextension-V2-ndk \
@@ -1453,6 +1455,7 @@ PRODUCT_PACKAGES += \
     libmi_dspp \
     libmieventnodewatch \
     libmlipay \
+    libmt_keysoter \
     libpaperMode \
     librhytheyecare \
     libsdr2hdr \
@@ -1606,6 +1609,7 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.radio.xml \
     vendor.qti.qccsyshal_aidl-service.xml \
     fod-aidl.xml \
+    manifest_vendor.xiaomi.hardware.aidl.mtkeysoter.xml \
     manifest_vendor.xiaomi.hardware.mlipay.xml \
     misensor_camera.xml \
     vendor.qti.camera.offlinecamera-impl.xml \
@@ -1620,6 +1624,7 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hw.touchfeature-service.xml \
     vendor.xiaomi.sensor.citsensorservice.aidl.xml \
     C2PAInternetService \
+    SoterProvisioningTool \
     adpl \
     adsprpcd \
     audioadsprpcd \
@@ -1749,7 +1754,8 @@ PRODUCT_PACKAGES += \
     wfdservice64 \
     vendor.xiaomi.hw.touchfeature-service \
     vendor.xiaomi.sensor.citsensorservice.aidl \
-    mlipayd
+    mlipayd \
+    mtd_keysoter
 
 PRODUCT_PACKAGES += \
     system_ext_priv-app_ims_lib_arm64_libSurfaceUtil_jni_so \
