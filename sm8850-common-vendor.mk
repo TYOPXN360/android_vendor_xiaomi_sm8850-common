@@ -375,6 +375,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/init/init.embmssl_server.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.embmssl_server.rc \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/init/init.qccvendor.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qccvendor.rc \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/init/init.qt-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qt-service.rc \
+    vendor/xiaomi/sm8850-common/proprietary/vendor/etc/init/init.qti.ese.strongbox.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.ese.strongbox.rc \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/init/init.qti.media.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.media.rc \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/init/init.qti.qcv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.qcv.rc \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/init/init.time_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.time_daemon.rc \
@@ -1695,6 +1696,7 @@ PRODUCT_PACKAGES += \
     init.qcom.sensors \
     init.qcom \
     init.qcrild \
+    init.qti.ese.strongbox \
     init.qti.kernel \
     init.qti.keymaster \
     init.qti.media \

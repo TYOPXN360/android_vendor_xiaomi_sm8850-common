@@ -29476,6 +29476,14 @@ sh_binary {
 }
 
 sh_binary {
+    name: "init.qti.ese.strongbox",
+    owner: "xiaomi",
+    src: "proprietary/vendor/bin/init.qti.ese.strongbox.sh",
+    filename: "init.qti.ese.strongbox.sh",
+    soc_specific: true,
+}
+
+sh_binary {
     name: "init.qti.kernel",
     owner: "xiaomi",
     src: "proprietary/vendor/bin/init.qti.kernel.sh",
